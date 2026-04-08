@@ -7,10 +7,10 @@ public class java_basic {
        Scanner sc = new Scanner(System.in);
        int number = sc.nextInt();
 
-       if(number % 2 == 0){
-        System.out.println("Even");
+       if(number > 0){
+        System.out.println("POSITIVE");
        }else{
-        System.out.println("odd");
+        System.out.println("NEGATIVE");
        }
     }
 }
